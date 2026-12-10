@@ -1,13 +1,13 @@
-LATEST VERSION (v1.16.0-alpha.1+mc26.4-rc-2)
+LATEST VERSION (v1.16.0+mc26.4)
+linux-aarch64: 1781400c5f8a07aa0aa22dea3f1dff7673805e6215962618fd89d1a3b63fbd2c
+linux-x86_64: 93488f99a57512f2c72dde6d20eec58f72f035bd1d1fa76b3f51b9d78b60f3cf
+macos-aarch64: c24050d0431c99b3f32a28bd5130f87cc295173d6187f4c954d0e4f6108358dd
+windows-x86_64: 3deb0132b90ff288192a90cecd448257be339f8ed2dbc818887b6e62bb181510
+
+-------------------- PREVIOUS VERSION (v1.16.0-alpha.1+mc26.4-rc-2) --------------------
+
+PREVIOUS VERSION (v1.16.0-alpha.1+mc26.4-rc-2)
 linux-aarch64: 771a1542a1ee96a7582576689ff98c52ddd1cc82a558eee81fa98d4897941eab
 linux-x86_64: b874910e707e65d5c0f6eb279f50eb02157c76ff6b48855dd485a1558ce3fa49
 macos-aarch64: e016fd05dd7f396a07dca033f52c4c089e9b859abba06ef60d83b31d22a63b7b
 windows-x86_64: fc4d83f2ffaf125b8cabfbb4b11d22c629896f0a697a698e043a47c4a1d154c8
-
--------------------- PREVIOUS VERSION (v1.16.0-alpha.1+mc26.4-rc-1) --------------------
-
-PREVIOUS VERSION (v1.16.0-alpha.1+mc26.4-rc-1)
-linux-aarch64: 5bbbcb5ea9ad032e1664ff59cccfa100c603a9c625e6d2033792da6491fd4c7d
-linux-x86_64: 5c87341563422ec5a8037b21809d9c6d9332a524f0c2806dd8ad61c56a968de0
-macos-aarch64: 643401d19a0d5a87e1e4092aa8c7bced0e96c517d7ea4134586dcf77e061d273
-windows-x86_64: e946a20d71d23490c413e444c697b3535c256d6c4390da8e525c21ed13042727
